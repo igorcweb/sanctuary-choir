@@ -24,6 +24,8 @@ $(".selection").on("click", function () {
     $("#easter").removeClass("d-none");
   } else if ($(this).hasClass("cm")) {
     $("#cm").removeClass("d-none");
+  } else if ($(this).hasClass("advent-3")) {
+    $("#advent-3").removeClass("d-none");
   }
   $("audio").each(function () {
     $(this)[0].pause();
@@ -96,42 +98,26 @@ $(document).on("mouseout", ".selection", function () {
 //   },
 // ];
 
-const easterDiv = $(".easter.music");
+const advent3Div = $(".advent-3.music");
 
-const easter = [
+const advent3 = [
   {
-    title: "Christ the Lord Is Risen Today",
+    title: "Savior of the Nations, Come",
   },
   {
-    title: "Song over the Waters",
+    title: "Luke 1: My Soul Rejoices in My God",
   },
   {
-    title: "Gloria",
+    title: "Gospel Acclamation",
   },
   {
-    title: "Psalm 118: This Is the Day the Lord Has Made",
+    title: "Holy Is His Name",
   },
   {
-    title: "Easter Sequence, Gospel Acclamation",
-  },
+    title: "Waiting in Silence",
+  },  
   {
-    title: "Christ the Lord",
-  },
-  {
-    title: "Holy",
-  },
-  
-  {
-    title: "When We Eat This Bread",
-  },
-  {
-    title: "Lamb of God",
-  },
-  {
-    title: "O Sacrament Most Holy",
-  },
-  {
-    title: "Jesus Christ Is Risen Today",
+    title: "Come, O Long Expected Jesus",
   },
 ];
 
@@ -172,7 +158,7 @@ function populateTracks(track, div, folder) {
 // populateTracks(mp, mpDiv, "missa-pacem");
 // populateTracks(cm, cmDiv, "english-chant-mass");
 // populateTracks(ps, psDiv, "palm-sunday");
-populateTracks(easter, easterDiv, "easter-sunday");
+populateTracks(advent3, advent3Div, "advent-3");
 
 $(".audio-control").on("play", function () {
   $(".audio-control")
