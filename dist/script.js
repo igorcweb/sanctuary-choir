@@ -102,11 +102,7 @@ const advent3Div = $(".advent-3.music");
 
 const advent3 = [
   {
-    title: "Luke 1: My Sould Rejoices in My God",
-  },
-
-  {
-    title: "Psalm 118: This Is the Day the Lord Has Made",
+    title: "Luke 1: My Soul Rejoices in My God",
   },
   {
     title: "Gospel Acclamation",
@@ -117,9 +113,6 @@ const advent3 = [
   {
     title: "Waiting in Silence",
   },  
-  {
-    title: "When We Eat This Bread",
-  },
   {
     title: "Come, O Long Expected Jesus",
   },
