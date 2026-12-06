@@ -102,6 +102,9 @@ const advent3Div = $(".advent-3.music");
 
 const advent3 = [
   {
+    title: "Savior of the Nations, Come",
+  },
+  {
     title: "Luke 1: My Soul Rejoices in My God",
   },
   {
